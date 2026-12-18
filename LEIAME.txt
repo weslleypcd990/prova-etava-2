@@ -1,0 +1,47 @@
+SGMostra - Material da Avaliação da Etapa 2 (DSW 2026.2)
+========================================================
+
+Este repositório tem o projeto inicial da prova, já criado e configurado:
+
+  mostra/                 Configurações do projeto (settings.py, urls.py)
+  projetos/               App dos projetos: models, admin e as views/rotas da
+                          página inicial e do detalhe (em funções)
+  projetos/templates/     Templates das páginas de projetos
+  contas/                 App (vazio) para login, logout e cadastro
+  contas/templates/       Templates de login e de cadastro
+  templates/base.html     Template base (cabeçalho, menu e rodapé)
+  static/css/style.css    Folha de estilos. Não mude este arquivo.
+  db.sqlite3              Banco com usuários e projetos de exemplo
+  RESPOSTAS.txt           Escreva aqui o seu nome e as letras da Parte B.
+  .gitignore              Já está na pasta certa.
+  requirements.txt        Dependências do projeto (o Pillow já está nele).
+
+Como executar, na pasta descompactada (a que tem o arquivo manage.py):
+
+  python -m venv venv
+  source venv/bin/activate      (Windows: venv\Scripts\activate)
+  pip install -r requirements.txt
+  python manage.py runserver
+
+Usuários do banco (a senha de todos é mostra2026):
+
+  admin   superusuário (acesso ao Admin)
+  ana     autora de 3 projetos
+  bruno   autor de 2 projetos
+
+Documentação do Django em português:
+  https://docs.djangoproject.com/pt-br/6.1/
+
+Dicas:
+
+- Os imports já estão escritos nos arquivos. O restante do código você
+  digita. Algumas linhas de import estão com # no começo: tire o # só
+  depois de criar o que a linha importa (senão o projeto não abre).
+- Você pode copiar e colar trechos da documentação do Django.
+- Você tem 4 aulas. Pode fazer pausas. A ordem das questões é livre.
+- Os models já estão prontos. Não mude os campos que já existem.
+- Os comentários dentro dos templates (<!-- ... -->) mostram o que deve
+  aparecer em cada parte.
+- Não mude o style.css.
+- O arquivo .gitignore começa com ponto e pode ficar escondido.
+  No Linux/Mac, use "ls -a" para ver. No Windows, ative "Itens ocultos".
